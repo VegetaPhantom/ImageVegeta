@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #2c2f33;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: white;
+}
+
+.container {
+  text-align: center;
+  background: #23272a;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+.image-box img {
+  max-width: 100%;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border: 2px solid #7289da;
+}
+
+button {
+  background: #7289da;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #5b6eae;
+}
+
+.hidden {
+  display: none;
+}
+
+#instruction {
+  margin-top: 20px;
+  background: #1e2124;
+  padding: 15px;
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+kbd {
+  background: #40444b;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
